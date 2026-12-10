@@ -214,8 +214,8 @@ _workspace/                    ③ 에이전트 간 결과 파일 (gitignore)
 | 3 | ✅ 스킬: `pinut-flow` + 절차 5개(db-change·new-screen·finish·release-prep·postmortem) + PR 템플릿 | 완료 2026-12-10 |
 | 4 | ✅ 에이전트 정비(경로 제거·[PC 전용]/[어디서나] 표시·`_workspace` 결과·판정 규칙·코덱스 제거·WORKLOG 쓰기 중단), 외부 스킬 2개 제거, `scripts/harness/adb.sh` | 완료 2026-12-10 |
 | 5 | ✅ 훅(위험 명령 확인·편집 뒤 알림) + `npm run check:harness`(9가지 검사) + ESLint 규칙 2개(RN Alert·types.ts interface) | 완료 2026-12-10 |
-| 6 | CI (PIPELINE.md 1~2단계) | 클라우드 가능 |
-| 7 | 브랜치 보호·PR 흐름, 자동 배포 (PIPELINE.md 3~5단계) | 사용자 GitHub 설정 필요 |
+| 6 | ⏸ 보류(2026-12-10) — CI. 지금은 Claude 혼자 작업하고 `finish` 스킬이 tsc·lint·check:harness 를 돌려서 충분. 다시 할 때: 사람이 직접 커밋하는 일이 잦아질 때, 브랜치 보호를 걸 때. 시작은 PR 마다 tsc·lint·check:harness 한 작업(파일 1개)부터 | — |
+| 7 | ⏸ 보류 — 브랜치 보호·자동 배포(6단계 CI 가 먼저 필요) | 사용자 GitHub 설정 필요 |
 
 ### 결정 필요
 1. 노션 — 계속(저장소가 원본, 노션은 복사) / GitHub 로 이전 / 중단
