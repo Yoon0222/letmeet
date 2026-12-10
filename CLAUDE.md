@@ -59,7 +59,7 @@ docs/               memory/(STATE·LESSONS·decisions) · HARNESS · PIPELINE ·
 - 기능을 숨기고 켜는 건 `src/constants/features.ts` 스위치(서버 스위치와 함께).
 - 비슷한 기존 코드를 먼저 찾아 같은 방식으로. 공용 UI·`src/lib` 함수가 있으면 재사용.
 
-## 작업 흐름 (상세는 `docs/HARNESS.md` 4장 — `pinut-flow` 스킬로 옮길 예정)
+## 작업 흐름 — 코드를 바꾸는 일은 `pinut-flow` 스킬로 시작
 | 일 | 순서 |
 |---|---|
 | 문구·작은 수정 | 구현 → tsc·lint → 마무리 |
@@ -68,6 +68,7 @@ docs/               memory/(STATE·LESSONS·decisions) · HARNESS · PIPELINE ·
 | 결제·권한·개인정보 | 위 흐름 + `security-reviewer` 필수 |
 | 릴리스 | `deploy-status` → `release` → 사람 승인 → `recorder` |
 | 사고·리젝 | 원인(5 Whys, `rca-methodology`) → 최소 수정 → `LESSONS.md` + 막는 장치 |
+- 절차 스킬: `db-change`(DB) · `new-screen`(화면) · `finish`(마무리) · `release-prep`(릴리스) · `postmortem`(사고 → 규칙).
 - 마무리 = `STATE.md` 갱신(바뀐 칸), 사고였으면 `LESSONS.md`, 큰 결정이면 `docs/memory/decisions/`. 에이전트 결과 파일은 `_workspace/<작업명>/`(git 제외).
 - 판정: 🔴(병합 차단: 데이터 손실·권한 구멍·결제 오류·크래시·구버전 앱 깨짐) 0개, 🟡 3개 이하면 통과.
 

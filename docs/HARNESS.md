@@ -211,7 +211,7 @@ _workspace/                    ③ 에이전트 간 결과 파일 (gitignore)
 | 0 | ✅ harness-100 스킬 9개·에이전트 2개 가져오기 | 완료 2026-12-10 |
 | 1 | ✅ `docs/memory/`(STATE·LESSONS·decisions), HANDOFF 보관 | 완료 2026-12-10 |
 | 2 | ✅ CLAUDE.md(AGENTS.md 흡수)·폴더별 CLAUDE.md(src/app·supabase·supabase/functions·web-admin) | 완료 2026-12-10 |
-| 3 | 스킬: `pinut-flow` + 절차 5개 + 확장 2개 | 클라우드 가능 |
+| 3 | ✅ 스킬: `pinut-flow` + 절차 5개(db-change·new-screen·finish·release-prep·postmortem) + PR 템플릿 | 완료 2026-12-10 |
 | 4 | 에이전트 9개 정비, 외부 스킬 정리 | 클라우드 가능, PC 에서 device-qa 확인 |
 | 5 | 훅 + 검사 스크립트, ESLint 커스텀 규칙 | 클라우드 가능 |
 | 6 | CI (PIPELINE.md 1~2단계) | 클라우드 가능 |
