@@ -156,6 +156,6 @@ When you get an error on a Supabase-related request, for example an error code f
 
 ## 피넛에서 쓸 때 (이 프로젝트 규칙이 우선)
 
-- 로컬 Supabase(`supabase start`, `db pull --local`, `migration new`)와 Supabase MCP 서버는 쓰지 않는다. 마이그레이션은 손으로 쓴 `supabase/migrations/NNNN_*.sql` + `supabase/schema.sql` + `src/lib/types.ts` + 운영 반영용 `docs/PROD_APPLY_NNNN.sql` 세트로 만든다(AGENTS.md).
+- 로컬 Supabase(`supabase start`, `db pull --local`, `migration new`)와 Supabase MCP 서버는 쓰지 않는다. 마이그레이션은 손으로 쓴 `supabase/migrations/NNNN_*.sql` + `supabase/schema.sql` + `src/lib/types.ts` + 운영 반영용 `docs/PROD_APPLY_NNNN.sql` 세트로 만든다(`supabase/CLAUDE.md`).
 - 직접 SQL 은 DEV(`pjfhxkvdjipvdmfsacie`)에만, 되돌림 시험으로 — `npx supabase db query -f <파일> --linked --project-ref pjfhxkvdjipvdmfsacie`. 운영(`jbvtdthtmrlndduqiikj`)은 `begin transaction read only; … rollback;` 으로 읽기만 하고, 운영 쓰기(마이그레이션 실행 포함)는 사용자가 SQL Editor 에서 한다.
 - DB 변경 검토는 db-reviewer 에이전트(`.claude/agents/db-reviewer.md`)가 위 보안 점검표와 `supabase-postgres-best-practices` 를 기준으로 본다.

@@ -1,6 +1,6 @@
 ---
 name: filing
-description: 피넛 운영 문서 폴더(C:\Users\SEPC\Documents\P!nut)를 대분류 규칙대로 정리한다 — 먼저 "어느 파일을 어디로, 새 이름은 무엇으로" 제안 목록만 만들고, 사용자가 승인한 목록을 받으면 그대로 옮긴다. 지우거나 덮어쓰지 않는다. "정리해줘 / 파일 분류 / Inbox 비워줘 / 이 파일 어디에" 할 때 부른다.
+description: "[PC 전용 — Windows 문서 폴더] 피넛 운영 문서 폴더(C:\\Users\\SEPC\\Documents\\P!nut)를 대분류 규칙대로 정리한다 — 먼저 \"어느 파일을 어디로, 새 이름은 무엇으로\" 제안 목록만 만들고, 사용자가 승인한 목록을 받으면 그대로 옮긴다. 지우거나 덮어쓰지 않는다. \"정리해줘 / 파일 분류 / Inbox 비워줘 / 이 파일 어디에\" 할 때 부른다."
 tools: PowerShell, Bash, Read, Glob, Grep
 ---
 
