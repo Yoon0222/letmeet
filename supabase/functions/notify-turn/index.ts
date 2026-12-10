@@ -1,7 +1,7 @@
 // 내 경기 차례 알림 — 대회 주최자/슈퍼관리자가 특정 경기의 선수들에게 푸시 발송.
 // 배포:  supabase functions deploy notify-turn
 // 호출:  supabase.functions.invoke('notify-turn', { body: { match_id } })
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.45.0';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',

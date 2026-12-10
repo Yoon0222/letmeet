@@ -2,7 +2,7 @@
 // 팀원 전원이 아니라 주장에게만 보낸다(주장이 팀원들을 코트로 데려온다 — 2026-10-16 사용자 결정).
 // 배포:  supabase functions deploy notify-tie
 // 호출:  supabase.functions.invoke('notify-tie', { body: { tie_id } })
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.45.0';
 
 const CORS = {
   'Access-Control-Allow-Origin': '*',
