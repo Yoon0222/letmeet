@@ -76,3 +76,6 @@ google-services.json
 /.codex-build/
 /.codex-finalizer/
 .chart-data-*/
+
+# 하네스 에이전트 작업 파일
+_workspace/
