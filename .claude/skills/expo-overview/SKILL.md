@@ -118,3 +118,7 @@ npx --yes @expo/agent-cli@latest feedback --category skills --subject "expo-over
 ```
 Only submit when you have something specific and actionable to report. Include as much relevant context as possible.
 If an agent repeatedly fails at an Expo task or the user has to step in, submit a brief report of the task, expected result, and what went wrong using `--category evals` and the relevant Expo package or command as `--subject`.
+
+## 피넛에서 쓸 때
+
+- 피넛 저장소에서는 `expo-project-structure`(새 프로젝트 전용)·`eas-simulator`(클라우드 시뮬레이터) 스킬을 지웠다(2026-12-10) — 본문의 그 안내는 건너뛴다. 실기기 확인은 `device-qa`, 폴더 구조는 `CLAUDE.md` 폴더 지도를 따른다.

@@ -212,12 +212,11 @@ _workspace/                    ③ 에이전트 간 결과 파일 (gitignore)
 | 1 | ✅ `docs/memory/`(STATE·LESSONS·decisions), HANDOFF 보관 | 완료 2026-12-10 |
 | 2 | ✅ CLAUDE.md(AGENTS.md 흡수)·폴더별 CLAUDE.md(src/app·supabase·supabase/functions·web-admin) | 완료 2026-12-10 |
 | 3 | ✅ 스킬: `pinut-flow` + 절차 5개(db-change·new-screen·finish·release-prep·postmortem) + PR 템플릿 | 완료 2026-12-10 |
-| 4 | 에이전트 9개 정비, 외부 스킬 정리 | 클라우드 가능, PC 에서 device-qa 확인 |
+| 4 | ✅ 에이전트 정비(경로 제거·[PC 전용]/[어디서나] 표시·`_workspace` 결과·판정 규칙·코덱스 제거·WORKLOG 쓰기 중단), 외부 스킬 2개 제거, `scripts/harness/adb.sh` | 완료 2026-12-10 |
 | 5 | 훅 + 검사 스크립트, ESLint 커스텀 규칙 | 클라우드 가능 |
 | 6 | CI (PIPELINE.md 1~2단계) | 클라우드 가능 |
 | 7 | 브랜치 보호·PR 흐름, 자동 배포 (PIPELINE.md 3~5단계) | 사용자 GitHub 설정 필요 |
 
 ### 결정 필요
 1. 노션 — 계속(저장소가 원본, 노션은 복사) / GitHub 로 이전 / 중단
-2. 외부 스킬 2개 제거 여부
-3. `_workspace/` 를 git 에 안 올림(기본) vs PR 마다 남김
+2. `_workspace/` 를 git 에 안 올림(기본) vs PR 마다 남김
