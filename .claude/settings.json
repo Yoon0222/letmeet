@@ -8,7 +8,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo Handoff: Peanut is a shared Codex(design)+Claude(logic) project on pinut-v2.0 branches. Read docs/HANDOFF.md for Codex-to-Claude requests and latest changes BEFORE working (the recorder agent can summarize it), and add a Claude-to-Codex entry with the recorder agent BEFORE finishing."
+            "command": "echo '[피넛 하네스] 지금 상태(docs/memory/STATE.md) — 작업 전 확인. 과거 사고 규칙은 docs/memory/LESSONS.md, 설계는 docs/HARNESS.md.'; cat \"$CLAUDE_PROJECT_DIR/docs/memory/STATE.md\" 2>/dev/null; echo; echo \"브랜치: $(git -C \"$CLAUDE_PROJECT_DIR\" branch --show-current 2>/dev/null) · 커밋 안 한 변경: $(git -C \"$CLAUDE_PROJECT_DIR\" status --porcelain 2>/dev/null | wc -l | tr -d ' ')개\""
           }
         ]
       }

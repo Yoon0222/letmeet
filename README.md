@@ -161,7 +161,7 @@ supabase/
 ├── functions/                    # Edge Functions 16종 (위 목록 참고) + _shared
 └── migrations/                   # 0001 ~ 0099 (번호순 실행)
 
-docs/                             # WORKLOG(작업 일지) · HANDOFF · PROD_APPLY_*.sql(운영 DB 반영용)
+docs/                             # memory/(STATE·LESSONS·decisions) · HARNESS·PIPELINE · WORKLOG · PROD_APPLY_*.sql · archive/
 ```
 
 ---
