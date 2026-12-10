@@ -32,7 +32,7 @@ R: release-prep 스킬 (deploy-status → release 에이전트 → 사람 승인
 H: 원인 파악(변경점 분석) → 최소 수정(S/M/D/P 흐름) → 사람 승인 배포 → postmortem 스킬
 ```
 
-- **검사** = `npx tsc --noEmit` · `npx expo lint`(관리자 웹을 바꿨으면 그쪽도) — 0 에러여야 다음으로. 번들 위험(새 네이티브 모듈·플랫폼 파일)이 있으면 `npx expo export --platform ios`.
+- **검사** = `npx tsc --noEmit` · `npx expo lint` · `npm run check:harness`(관리자 웹을 바꿨으면 그쪽도) — 0 에러여야 다음으로. 번들 위험(새 네이티브 모듈·플랫폼 파일)이 있으면 `npx expo export --platform ios`.
 - 독립 노드(qa-pickle·security-reviewer·design-reviewer)는 한 번에 병렬로 불러도 된다.
 - PC 전용 노드(device-qa)를 클라우드에서 만나면 건너뛰고 "실기기 확인 필요: <항목>"을 finish 에 넘긴다.
 
@@ -41,7 +41,7 @@ H: 원인 파악(변경점 분석) → 최소 수정(S/M/D/P 흐름) → 사람 
 | 노드 | 넘길 것 | 결과 파일 | 통과 |
 |---|---|---|---|
 | ux-designer | 기능·대상 사용자·수용 기준 | `00_ux.md` | 상태 5종·역할별 차이 있음 |
-| 검사 | — | `01_checks.md`(명령과 결과 요약) | tsc·lint 0 |
+| 검사 | — | `01_checks.md`(명령과 결과 요약) | tsc·lint·check:harness 0 |
 | db-reviewer | 마이그레이션 번호·의도 | `02_db_review.md` | 동기화 ✅, DEV 시험 통과, 🔴 0 |
 | qa-pickle | 기능·수용 기준·`00_ux.md` | `03_qa.md` | 판정 규칙 |
 | device-qa | 흐름·수용 기준 | `04_device_qa.md` + 캡처 | 흐름 ✅ 또는 수동 확인 명시 |

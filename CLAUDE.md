@@ -15,10 +15,11 @@
 ## 스택
 Expo SDK 56 · React Native 0.85 · expo-router(typed routes) · TypeScript strict · Supabase(Auth·Postgres·RLS·Realtime·Storage·Edge Functions/Deno) · 관리자 웹 Next.js 16(`web-admin/`) · 결제 토스페이먼츠 · DUPR API · 네이버 지도 · expo-notifications(FCM) · expo-updates(OTA) · date-fns(`ko`) · Ionicons. 상태 관리는 React Context(`src/contexts/`)만.
 
-## 명령어 (변경 뒤 tsc·lint 는 반드시 0 에러)
+## 명령어 (변경 뒤 tsc·lint·check:harness 는 반드시 0 에러)
 ```bash
 npx tsc --noEmit                 # 타입
-npx expo lint                    # 린트
+npx expo lint                    # 린트 (RN Alert·types.ts interface 금지 규칙 포함)
+npm run check:harness            # 하네스 검사: 마이그레이션 동기화·뷰 재생성·엣지 import 버전·색 리터럴 증가·시크릿·인코딩
 npx expo export --platform ios --output-dir <임시폴더>   # JS 번들 확인(필요 시, 끝나면 삭제)
 npm --prefix web-admin run lint && (cd web-admin && npx tsc --noEmit)   # 관리자 웹을 바꿨을 때
 npm start                        # Metro (dev-client)
@@ -73,6 +74,7 @@ docs/               memory/(STATE·LESSONS·decisions) · HARNESS · PIPELINE ·
 - 판정: 🔴(병합 차단: 데이터 손실·권한 구멍·결제 오류·크래시·구버전 앱 깨짐) 0개, 🟡 3개 이하면 통과.
 
 ## 사용자 승인 없이 하지 않는 것
+(이 중 명령으로 하는 것은 PreToolUse 훅 `scripts/harness/hooks/guard-bash.mjs` 가 확인 창을 띄운다.)
 운영 DB 쓰기 · `main`/`pinut-v2.0-dev` 푸시·태그 · 운영 엣지 함수 배포 · 관리자 웹 `--prod` 배포 · EAS production 빌드·제출·OTA · 결제·결제수단 등록 · 실제 사용자에게 가는 알림·메시지 · 삭제·탈퇴 · `app_config` 변경. 승인은 그때그때 받는다(한 번 승인이 다음 일로 이어지지 않음).
 
 ## PC 세션과 클라우드 세션

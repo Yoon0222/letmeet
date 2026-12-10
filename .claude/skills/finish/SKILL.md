@@ -6,7 +6,7 @@ description: "피넛 작업 마무리 절차 — 검사 재확인, _workspace �
 # finish — 마무리
 
 ## 단계
-1. **검사 다시**: `npx tsc --noEmit` · `npx expo lint`(관리자 웹을 바꿨으면 그쪽도). 실패면 마무리하지 않는다.
+1. **검사 다시**: `npx tsc --noEmit` · `npx expo lint` · `npm run check:harness`(관리자 웹을 바꿨으면 그쪽도). 색 리터럴을 줄였으면 `npm run check:harness -- --update-baseline` 으로 기준을 낮춰 함께 커밋. 실패면 마무리하지 않는다.
 2. **변경 확인**: `git status --short` · `git diff --stat`. 이번 일과 무관한 변경은 스테이징하지 않고 사용자에게 알린다. `.env`·키 파일·`_workspace/` 는 커밋하지 않는다.
 3. **결과 모으기**: `_workspace/<작업명>/` 의 리포트에서 판정·미해결 🔴🟡·미수행 노드·실기기 확인 필요 항목을 뽑는다.
 4. **커밋**: 경로를 지정해 스테이징. 메시지 `<종류>(<범위>): <무엇을>` + 본문(왜·주의) + 세션이 정한 attribution 줄. 종류: feat·fix·refactor·docs·chore·db.
@@ -30,7 +30,7 @@ S|M|D|P|R|H · 검사 ✅ · db-reviewer ✅/— · qa ✅/— · security ✅/�
 ```
 
 ## 확인 목록
-- [ ] tsc·lint 0
+- [ ] tsc·lint·check:harness 0
 - [ ] 무관한 변경·비밀 파일 제외
 - [ ] STATE 갱신(필요 시 LESSONS·decisions)
 - [ ] 미수행·실기기 확인 필요 항목을 보고에 포함

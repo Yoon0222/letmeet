@@ -6,6 +6,7 @@
 // OS 네이티브 Alert 을 쓴다. iOS 에서 네비게이션 전환 중 JS <Modal> 을 present 하면
 // 모달이 안 보인 채 터치만 먹혀 홈이 잠기는 프리즈가 있었다. 이 경로는 네이티브 모듈이
 // 있어야 도달하므로(웹은 모듈이 no-op → 여기 안 옴) 네이티브 Alert 로 충분하다.
+// eslint-disable-next-line no-restricted-imports -- 부팅 직후 네이티브 전용 안내(위 주석)
 import { Alert } from 'react-native';
 
 // 네이티브 모듈 방어적 로드 — 없으면 null → 조용히 skip.

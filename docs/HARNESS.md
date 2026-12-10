@@ -213,7 +213,7 @@ _workspace/                    ③ 에이전트 간 결과 파일 (gitignore)
 | 2 | ✅ CLAUDE.md(AGENTS.md 흡수)·폴더별 CLAUDE.md(src/app·supabase·supabase/functions·web-admin) | 완료 2026-12-10 |
 | 3 | ✅ 스킬: `pinut-flow` + 절차 5개(db-change·new-screen·finish·release-prep·postmortem) + PR 템플릿 | 완료 2026-12-10 |
 | 4 | ✅ 에이전트 정비(경로 제거·[PC 전용]/[어디서나] 표시·`_workspace` 결과·판정 규칙·코덱스 제거·WORKLOG 쓰기 중단), 외부 스킬 2개 제거, `scripts/harness/adb.sh` | 완료 2026-12-10 |
-| 5 | 훅 + 검사 스크립트, ESLint 커스텀 규칙 | 클라우드 가능 |
+| 5 | ✅ 훅(위험 명령 확인·편집 뒤 알림) + `npm run check:harness`(9가지 검사) + ESLint 규칙 2개(RN Alert·types.ts interface) | 완료 2026-12-10 |
 | 6 | CI (PIPELINE.md 1~2단계) | 클라우드 가능 |
 | 7 | 브랜치 보호·PR 흐름, 자동 배포 (PIPELINE.md 3~5단계) | 사용자 GitHub 설정 필요 |
 

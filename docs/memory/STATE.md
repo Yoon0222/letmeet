@@ -33,10 +33,12 @@
 8. **관리자 웹 로그인 E2E** — `web-admin/playwright.env.local` 테스트 계정 필요(사용자)
 9. **회비·플러스 출시 조건** — 토스 지급대행 계약, 법률·세무 검토, 라이브 키, pg_cron (사용자)
 10. **내정보 "결제 카드 관리"** — 클럽을 모두 떠난 회원이 카드를 지울 곳이 없음 (Claude, 미착수)
+11. **`notify-tie`·`notify-turn` 재배포** — 저장소에선 supabase-js 2.45.0 고정(2026-12-10). 운영 함수는 옛 import 그대로 — 다음 함수 배포 때 DEV 시험 후 운영(사용자 승인)
 
 더 오래된 열린 항목은 `docs/WORKLOG.md` "열린 항목"(정리 전 원본).
 
 ## 지금 쓰는 도구
+- 검사: `npx tsc --noEmit` · `npx expo lint` · `npm run check:harness`. 위험 명령은 훅이 확인 창을 띄운다.
 - Claude 만 사용(코덱스 종료, 2026-12-10). 하네스 설계: `docs/HARNESS.md`.
 - 실기기: Galaxy Fold SM-F958N(PC 에 USB·scrcpy) — PC 세션에서만.
 - 기록: 저장소(`docs/memory/`)가 원본. 노션은 복사본(PC 세션의 recorder) — 계속 쓸지 결정 대기.
