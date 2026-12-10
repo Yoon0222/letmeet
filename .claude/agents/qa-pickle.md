@@ -25,7 +25,7 @@ git status --short
 git diff
 ```
 커밋 안 된 변경 중 이번 기능과 무관한 것(코덱스·다른 세션 작업)은 리뷰하지 않고 "범위 밖"으로만 적는다.
-아래를 점검한다 (이 코드베이스의 관례 — AGENTS.md):
+아래를 점검한다 (이 코드베이스의 관례 — CLAUDE.md·src/app/CLAUDE.md·supabase/CLAUDE.md):
 - 색상 하드코딩 없이 `useTheme()` 사용, 간격은 `Spacing` 상수. 라이트/다크 둘 다 고려됐는지.
 - import 는 `@/` 별칭, 파일명 kebab-case.
 - 새 화면 위치: 로그인 후 화면은 `src/app/(tabs)/` 또는 `src/app/<feature>/`, 비로그인은 `src/app/(auth)/`. 모달은 루트 `src/app/_layout.tsx` 의 `<Stack.Screen>` 에 `presentation: 'modal'` 로 등록, 새 탭은 `src/app/(tabs)/_layout.tsx` 에 `<Tabs.Screen>`(Ionicons).

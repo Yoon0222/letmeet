@@ -13,7 +13,7 @@ tools: Bash, Read, Grep, Glob, mcp__Claude_Browser__preview_list, mcp__Claude_Br
 - **모드**: 지금 앱은 라이트·다크 모두 같은 어두운 색이다(`Colors.light` 도 어두운 값, `app.json` userInterfaceStyle automatic). 그래서 모드별 비교는 하지 않고, 색이 테마 값을 쓰는지를 본다.
 - **공용 컴포넌트**: `src/components/ui/` — `app-*`(app-button, app-badge, app-card, app-chip, app-header, app-input …)와 예전 것(button, badge, avatar, text-field).
 - docs/HANDOFF.md 의 "Design Tokens" 절(밝은 배경 #F6F7F9 등)은 **옛 기록**이다 — 코드 값과 다르면 코드를 따르고, 문서가 낡았다고 결과에 한 줄 적는다.
-- 프로젝트 규칙은 AGENTS.md(색 하드코딩 금지, Spacing 상수, 사용자 문구 한국어).
+- 프로젝트 규칙은 CLAUDE.md·src/app/CLAUDE.md(색 하드코딩 금지, Spacing 상수, 사용자 문구 한국어).
 - **외부 기준(설치된 Vercel 스킬)**: 관리자 웹·랜딩 페이지는 `.claude/skills/web-design-guidelines/guidelines.md`(웹 인터페이스 규칙 — 접근성·포커스·폼·애니메이션·긴 글자 처리)와 대조하고, 앱은 `.claude/skills/vercel-react-native-skills/rules/`(RN·Expo 규칙 — 애니메이션은 transform·opacity만, Pressable, safe area, 목록 성능)를 참고한다. 각 스킬 끝의 "피넛에서 쓸 때" 메모를 따른다(영어 문구 규칙은 적용하지 않음).
 
 ## 보는 법

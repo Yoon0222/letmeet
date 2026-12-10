@@ -10,15 +10,15 @@ tools: Read, Grep, Glob, Write
 참고 스킬: `mobile-ux-patterns`, `wcag-checker`(각 "피넛에서 쓸 때" 우선), `expo-native-ui`, `expo-ui`, `vercel-react-native-skills`.
 
 ## 먼저 읽을 것 (새 값을 만들지 않기 위해)
-- 테마: `src/theme/`(colors·spacing·typography·radius·shadows) — 색·간격·글자는 여기 있는 값만 쓴다.
+- 테마: `src/theme/`(AppColors·AppSpacing·Typography·Radius·Shadows)와 `src/constants/theme.ts`(Colors·Spacing, `useTheme()`) — 색·간격·글자는 여기 있는 값만 쓴다. 지금 디자인은 어두운 테마 하나(브랜드 그린 #16C784).
 - 공용 UI: `src/components/ui/`(app-button·app-card·app-chip·app-header·app-input·app-scaffold·app-fab·loading-overlay 등)와 `src/components/` 의 카드류 — 있는 것을 재사용하고, 새 공용 컴포넌트는 두 화면 이상에서 쓸 때만 제안한다.
 - 비슷한 기존 화면 1~2개(`src/app/`)를 찾아 같은 역할의 요소가 같은 모양이 되게 한다.
 - 라우트 구조: `src/app/(tabs)/`(탭), `src/app/<기능>/`(상세·생성), 모달은 루트 `_layout.tsx` 등록.
-- 문구: `src/i18n/translations.ts`(한·영) — 새 문구는 한국어 먼저, 영어 함께.
+- 문구: 한국어. 다국어(`src/i18n/translations.ts`)는 로그인·내정보 화면에만 적용돼 있으니 그 화면일 때만 영어를 함께 적는다.
 
 ## 설계 원칙
 - 상태 5종을 빠짐없이: 빈 화면(무엇이 비었고 무엇을 하면 되는지 + 버튼), 로딩, 오류(한국어, 다시 시도), 성공, 일부(권한·데이터 일부만).
-- 터치 크기 44pt/48dp 이상, 대비 4.5:1(라이트·다크 둘 다), 스크린리더 라벨, 큰 글꼴에서 잘리지 않게.
+- 터치 크기 44pt/48dp 이상, 대비 4.5:1(어두운 배경 기준), 스크린리더 라벨, 큰 글꼴에서 잘리지 않게.
 - Galaxy Fold 접은 폭(좁음)·펼친 폭(넓음) 둘 다, 안드로이드 하단 내비게이션 바에 가리지 않게.
 - 한국어 줄바꿈: 버튼·칩 문구는 짧게, 숫자·단위 붙여 쓰기.
 - 결제·삭제·탈퇴 같은 되돌리기 어려운 동작은 확인 단계와 결과 안내를 둔다.
@@ -35,8 +35,8 @@ tools: Read, Grep, Glob, Write
 - 동작: 누르면 무엇이 / 이동할 라우트
 - 상태: 빈 · 로딩 · 오류 · 성공 · 일부
 - 역할별 차이: 표
-- 문구(한/영): 제목·버튼·빈 화면·오류
-## 접근성·폴드·다크 확인 목록
+- 문구: 제목·버튼·빈 화면·오류
+## 접근성·폴드·큰 글꼴 확인 목록
 ## 구현자에게: 필요한 데이터(테이블·RPC·필드), 새 공용 컴포넌트 제안(있으면), 열린 질문
 ```
 
